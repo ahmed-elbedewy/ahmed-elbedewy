@@ -1,19 +1,12 @@
-<!--
- README مهيأة بالكامل تعمل داخل README.md لأنها تعتمد على HTML المتوافق مع GitHub Markdown
- 1) ضع صورة البانر داخل الريبو في المسار: assets/banner.png  (أو عدّل رابط الصورة أدناه)
- 2) غيّر الروابط (Live / Repo / LinkedIn / Email) حسب بياناتك
- 3) استبدل أي Placeholders بعناوين مشاريعك الحقيقية
--->
-
 <!-- ====== Banner ====== -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ahmed-elbedewy/ahmed-elbedewy/main/assets/banner.png" alt="Ahmed Abdelaziz | Frontend Developer" style="max-width:100%; border-radius:18px;" />
+  <img src="assets/profilePic.jpg" alt="Ahmed Abdelaziz | Frontend Developer" style="max-width:100%; border-radius:18px;" />
 </p>
 
 <!-- ====== Heading / Intro ====== -->
 <div align="center">
   <h1 style="margin: 12px 0 0; font-size: 34px;">Hi, I'm <span style="color:#22c55e">Ahmed Abdelaziz</span> 👋</h1>
-  <p style="font-size:16px; margin: 6px 0 0;">Frontend Developer • React  </p>
+  <p style="font-size:16px; margin: 6px 0 0;">Frontend Developer • React</p>
 
   <!-- Quick badges -->
   <a href="#about"><img src="https://img.shields.io/badge/Frontend-Developer-0ea5e9?style=for-the-badge&logo=javascript&logoColor=white" alt="Frontend Developer" /></a>
@@ -28,7 +21,7 @@
 <h2 id="about">🧑‍💻 About Me</h2>
 <ul>
   <li>🎓 Graduated from <strong>Higher Institute of Computer and Administrative Information Systems</strong>.</li>
-  <li>🎓 Graduate of <strong>ITI</strong> – Frontend Cross‑Platform Track.</li>
+  <li>🎓 Graduate of <strong>ITI</strong> – Frontend Cross-Platform Track.</li>
   <li>🎓 Graduate of <strong>Route Academy</strong> – Frontend Web Development.</li>
   <li>💡 Focused on <strong>React</strong>, <strong>UI/UX</strong>, and clean, accessible interfaces.</li>
   <li>🚀 I enjoy building responsive apps with great performance and DX.</li>
@@ -55,7 +48,7 @@
 <h2>✨ Highlights</h2>
 <ul>
   <li>✅ Responsive design, semantic HTML, and accessible UI components.</li>
-  <li>✅ State management with React hooks & Context API (and clean component patterns).</li>
+  <li>✅ State management with React hooks & Context API.</li>
   <li>✅ Deployments on Vercel / Firebase Hosting with CI-friendly setup.</li>
 </ul>
 
@@ -74,49 +67,34 @@
   <tbody>
     <tr>
       <td><strong>Smart Clinic</strong></td>
-      <td>final project for ITI internship</td>
+      <td>Final project for ITI internship</td>
       <td><a href="https://health-project-mu.vercel.app/" target="_blank">Live</a></td>
       <td><a href="https://github.com/ahmed-elbedewy/Smart_Clinic_Project" target="_blank">Repo</a></td>
       <td><code>React</code> • <code>Tailwind</code> • <code>SupaBase</code> • <code>Zustand</code> </td>
     </tr>
-   
   </tbody>
 </table>
-
-<!-- Collapsible more projects -->
-<!-- <details>
-  <summary><strong>More Projects</strong></summary>
-  <ul>
-    <li><a href="#">UI Component Library – React + Tailwind</a></li>
-    <li><a href="#">Auth Starter – React + Firebase</a></li>
-    
-  </ul>
-</details> -->
 
 <!-- ====== Education ====== -->
 <h2 id="education">🎓 Education</h2>
 <ul>
   <li>Higher Institute of Computer and Administrative Information Systems – Bachelor.</li>
-  <li>Information Technology Institute (ITI) – Frontend Cross‑Platform Track.</li>
+  <li>Information Technology Institute (ITI) – Frontend Cross-Platform Track.</li>
   <li>Route Academy – Frontend Web Development.</li>
 </ul>
 
-<!-- ====== GitHub Stats (optional) ====== -->
-<h2>📊 GitHub Stats</h2>
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmed-elbedewy&show_icons=true&hide_border=true" alt="stats" />
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=ahmed-elbedewy&hide_border=true" alt="streak" />
-</p>
-
 <!-- ====== Contact ====== -->
 <h2>📫 Contact</h2>
-<p>
-  <a href="mailto:ahmedelbedewy21@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-Contact-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="www.linkedin.com/in/ahmed-elbedewy007
-  
-
-" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Profile-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <!-- <a href="https://ahmed-portfolio.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit-22c55e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a> -->
+<p align="center">
+  <a href="mailto:ahmedelbedewy21@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-FF0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://wa.me/201144045412" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-elbedewy007" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
 <hr/>
