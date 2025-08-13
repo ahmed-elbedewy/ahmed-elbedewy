@@ -1,6 +1,6 @@
 <!-- ====== Banner ====== -->
 <p align="center">
-  <img src="assets/profilePic.jpg" alt="Ahmed Abdelaziz | Frontend Developer" style="max-width:100%; border-radius:18px;" />
+  <img src="assets/profilePic.jpg" alt="Ahmed Abdelaziz | Frontend Developer" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover;" />
 </p>
 
 <!-- ====== Heading / Intro ====== -->
